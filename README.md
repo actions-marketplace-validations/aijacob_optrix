@@ -258,7 +258,7 @@ The action fails the build if a helper gains tools outside its lane, the policy 
 
 ```yaml
 - uses: actions/checkout@v4
-- uses: aijacob/optrix@v0.1.0
+- uses: aijacob/optrix@v0.1.1
 ```
 
 ## FAQ

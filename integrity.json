@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.1.1",
   "files": {
     "hooks/guard.mjs": "b07d6ccf388bb1a71d95c6816e616fec8da09ea2396c9d60607a321654e0e83b",
     "hooks/io.mjs": "173592d4c994d86e84b6b5e6cd9fbe00034b924a9ac3e2d9940f9343cc6a20f5",
