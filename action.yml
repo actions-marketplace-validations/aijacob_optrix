@@ -1,5 +1,5 @@
 name: OPTRIX doctor
-description: Fail the build if OPTRIX helpers gain tools outside their lane, the guard policy breaks, guard code was modified, the log chain is broken, or an open plan is invalid.
+description: Fail the build if OPTRIX helpers leave their lane, guard policy or code breaks, the log chain breaks or a plan is invalid.
 author: Athul Iyju Jacob
 branding:
   icon: shield
