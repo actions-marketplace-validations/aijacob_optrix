@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- The licence is now Apache 2.0 instead of MIT, with a NOTICE file that credits Athul Iyju Jacob. Versions already released stay under MIT.
+
 ## 0.1.1
 
 - Shorter GitHub Action description, so it can be listed on the GitHub Marketplace.

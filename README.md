@@ -277,4 +277,10 @@ From the same workshop: [sigil](https://github.com/aijacob/sigil) (agent harness
 
 ## License
 
-MIT © Athul Iyju Jacob
+Apache 2.0 © Athul Iyju Jacob
+
+**Using OPTRIX in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/optrix/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with OPTRIX](https://img.shields.io/badge/made_with-OPTRIX-blue)](https://github.com/aijacob/optrix)
+```
