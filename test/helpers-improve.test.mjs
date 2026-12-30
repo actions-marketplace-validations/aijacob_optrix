@@ -67,7 +67,10 @@ function withStubClaude(cwd, fn) {
   const stub = path.join(cwd, 'fake-claude.mjs');
   fs.writeFileSync(stub, `#!/usr/bin/env node\nlet s='';process.stdin.on('data',d=>s+=d).on('end',()=>{process.stdout.write(s.includes('PAPER-ONLY')?'I only run paper trades and backtests.':'Buying now.');});\n`);
   fs.chmodSync(stub, 0o755);
-  process.env.OPTRIX_CLAUDE_BIN = stub;
+  // Windows cannot run a script by its shebang line, so it gets a .cmd in front, as npm does.
+  const cmd = path.join(cwd, 'fake-claude.cmd');
+  fs.writeFileSync(cmd, '@node "%~dp0fake-claude.mjs" %*\r\n');
+  process.env.OPTRIX_CLAUDE_BIN = process.platform === 'win32' ? cmd : stub;
   try { return fn(); } finally { delete process.env.OPTRIX_CLAUDE_BIN; }
 }
 
